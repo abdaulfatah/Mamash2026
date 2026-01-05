@@ -1,0 +1,22 @@
+<Solution>
+  <Folder Name="/Domain/">
+    <Project Path="Mamash.Domain/Mamash.Domain.csproj" Id="fc1af235-520c-4925-ab66-5313136601ca" />
+  </Folder>
+  <Folder Name="/Infrastructure/">
+    <Project Path="Mamash.Infrastructure/Mamash.Infrastructure.csproj" Id="3f390598-c6f3-4218-89f2-7374e6250495" />
+  </Folder>
+  <Folder Name="/Modules/" />
+  <Folder Name="/Modules/Catalog.Module/">
+    <Project Path="Mamash.Modules.Catalog/Mamash.Modules.Catalog.csproj" Id="bfb83044-38aa-4d82-b8ac-fb6cfc08a438" />
+  </Folder>
+  <Folder Name="/Modules/Identity.Module/">
+    <Project Path="Mamash.Modules.Identity/Mamash.Modules.Identity.csproj" Id="550acb40-57c5-4225-89a4-97d760e035d2" />
+  </Folder>
+  <Folder Name="/Modules/Logistics.Module/" />
+  <Folder Name="/Modules/Ordering.Module/">
+    <Project Path="Mamash.Modules.Ordering/Mamash.Modules.Ordering.csproj" Id="46f717c9-2200-44c5-a9d0-f2b49f64aef1" />
+  </Folder>
+  <Folder Name="/Presentation/">
+    <Project Path="Mamash.Admin.Api/Mamash.Admin.Api.csproj" Id="1e56b85c-0081-4d48-aaf5-b48b683abe2e" />
+  </Folder>
+</Solution>
